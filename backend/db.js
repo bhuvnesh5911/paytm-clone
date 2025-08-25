@@ -1,7 +1,7 @@
 // backend/db.js
 const mongoose = require('mongoose');
 
-mongoose.connect("mongodb://localhost:27017/paytm")
+mongoose.connect("mongodb+srv://bhuvneshlodha5911:IevB0O18F4D8jqnP@cluster0.dgzozc8.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
 
 // Create a Schema for Users
 const userSchema = new mongoose.Schema({
